@@ -8,6 +8,8 @@
     html, body {
       margin: 0;
       padding: 0;
+      width: 100%;
+      height: 100%;
       background: #f4f4f4;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
@@ -20,12 +22,14 @@
       padding: 24px;
       box-sizing: border-box;
     }
-    img {
-      max-width: 100%;
-      max-height: 90vh;
-      height: auto;
+    iframe.pdf-viewer {
+      width: 100%;
+      max-width: 1100px;
+      height: 85vh;
+      border: none;
       box-shadow: 0 2px 16px rgba(0,0,0,0.15);
       border-radius: 4px;
+      background: #fff;
     }
     a.download {
       margin-top: 16px;
@@ -38,8 +42,8 @@
 </head>
 <body>
   <div class="wrap">
-    <img src="COHS_poster.png" alt="COHS Poster">
-    <a class="download" href="COHS_poster.png" download>Download poster</a>
+    <iframe class="pdf-viewer" src="updated_COHS.pdf" title="COHS Poster"></iframe>
+    <a class="download" href="updated_COHS.pdf" download>Download poster (PDF)</a>
   </div>
 </body>
 </html>
